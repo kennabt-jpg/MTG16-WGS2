@@ -1,0 +1,35 @@
+name: genomics-basic
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.10
+  - pip
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  
+  # Essential scientific packages
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  
+  # Core bioinformatics
+  - biopython
+  - pysam
+  
+  # Essential alignment tools
+  - bwa
+  - samtools
+  - bcftools
+  
+  # Quality control
+  - fastqc
+  
+  # Additional via pip
+  - pip:
+    - plotly

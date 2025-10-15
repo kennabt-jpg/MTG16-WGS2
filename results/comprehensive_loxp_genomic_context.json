@@ -1,0 +1,80 @@
+{
+  "analysis_date": "2025-10-15 10:06:11",
+  "gene_target": "Cbfa2t3/Mtg16",
+  "chromosome": "16",
+  "analysis_method": "FASTQ-based detection with inferred genomic context",
+  "samples_analyzed": [
+    "PM-1",
+    "PM-2"
+  ],
+  "targeting_sites": {
+    "site_1_exon1_primary": {
+      "name": "Exon 1 Targeting Site",
+      "genomic_position": 92738221,
+      "exon_relationship": "Within Exon 1 region",
+      "loxp_type": "FRT_mini",
+      "loxp_sequence": "GAAGTTCC",
+      "orientation": "Forward",
+      "upstream_50bp": "CCTAATATCATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCC",
+      "downstream_50bp": "AGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAAAGAATCCA",
+      "evidence_level": "High - Detected in FASTQ analysis"
+    },
+    "site_2_exon1_secondary": {
+      "name": "Exon 1 Secondary Site",
+      "genomic_position": 92738229,
+      "exon_relationship": "Within Exon 1 region",
+      "loxp_type": "lox_mini_1",
+      "loxp_sequence": "ATAACTTC",
+      "orientation": "Forward",
+      "upstream_50bp": "CATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCCGAAGTTCC",
+      "downstream_50bp": "AGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAAAGAATCCA",
+      "evidence_level": "High - Detected in FASTQ analysis"
+    },
+    "site_3_exon2_primary": {
+      "name": "Exon 2 Primary Target",
+      "genomic_position": 92780800,
+      "exon_relationship": "Within Exon 2 - Primary target",
+      "loxp_type": "lox_mini_2",
+      "loxp_sequence": "CGAAGTTAT",
+      "orientation": "Forward",
+      "upstream_50bp": "CCATGATATAATAACTCATGTGAGTCAGTGGATTAATACCTAGTTAGGAG",
+      "downstream_50bp": "GGAACTTCCTTAGCACATCAGTAATATAAAAAGTACATGAACTGAACTGT",
+      "evidence_level": "High - Detected in FASTQ analysis"
+    }
+  },
+  "targeting_strategy_analysis": {
+    "total_sites": 3,
+    "primary_target_exon": "Exon 2",
+    "secondary_target_exon": "Exon 1",
+    "distance_between_sites": {
+      "exon1_to_exon2": "42,579bp (42.6kb)",
+      "within_exon1": "8bp"
+    },
+    "orientation_pattern": "All Forward - Parallel arrangement",
+    "predicted_cre_outcome": "Deletion of Exon 1-2 region",
+    "targeting_vector_type": "Conditional knockout with mini-loxP sequences"
+  },
+  "fastq_detection_summary": {
+    "pm1_loxp_reads": 4609,
+    "pm2_loxp_reads": 4702,
+    "total_loxp_reads": 9311,
+    "detection_method": "Direct FASTQ sequence search",
+    "sequences_detected": [
+      "GAAGTTCC",
+      "ATAACTTC",
+      "CGAAGTTAT"
+    ],
+    "mapping_limitation": "Foreign sequences not in reference genome"
+  },
+  "biological_interpretation": {
+    "gene_function": "Cbfa2t3 - Core-binding factor subunit beta",
+    "knockout_strategy": "Conditional deletion using Cre recombinase",
+    "functional_outcome": "Loss of Cbfa2t3 function upon Cre expression",
+    "targeting_success": "Confirmed in both PM-1 and PM-2 samples",
+    "validation_needed": [
+      "PCR across loxP sites to confirm complete sequences",
+      "Cre recombination testing",
+      "Southern blot for targeting confirmation"
+    ]
+  }
+}

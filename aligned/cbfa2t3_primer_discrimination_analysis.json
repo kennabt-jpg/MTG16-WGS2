@@ -1,0 +1,112 @@
+{
+  "primer_analysis": {
+    "Cbfa2t3-6_FL": {
+      "forward": {
+        "sequence": "CCTGAGCCAGTCTGGGAGTT",
+        "length": 20,
+        "gc_content": 60.0,
+        "tm_simple": 64,
+        "reverse_complement": "AACTCCCAGACTGGCTCAGG"
+      },
+      "reverse": {
+        "sequence": "TCTTGAAAACCACACTGCTCGAT",
+        "length": 23,
+        "gc_content": 43.5,
+        "tm_simple": 66,
+        "reverse_complement": "ATCGAGCAGTGTGGTTTTCAAGA"
+      },
+      "reporter": {
+        "sequence": "CAGCCCAAGCTGATC",
+        "length": 15,
+        "gc_content": 60.0,
+        "tm_simple": 48,
+        "reverse_complement": "GATCAGCTTGGGCTG"
+      },
+      "purpose": "Amplifies across loxP insertion site",
+      "description": "Floxed allele detection"
+    },
+    "Cbfa2t3-6_WT": {
+      "forward": {
+        "sequence": "GGAAACCTGAGCCAGTCTG",
+        "length": 19,
+        "gc_content": 57.9,
+        "tm_simple": 60,
+        "reverse_complement": "CAGACTGGCTCAGGTTTCC"
+      },
+      "reverse": {
+        "sequence": "ACACTATAAGTGGCTGCAGAGACAG",
+        "length": 25,
+        "gc_content": 48.0,
+        "tm_simple": 74,
+        "reverse_complement": "CTGTCTCTGCAGCCACTTATAGTGT"
+      },
+      "reporter": {
+        "sequence": "CAGCCGAGATTCTAGAT",
+        "length": 17,
+        "gc_content": 47.1,
+        "tm_simple": 50,
+        "reverse_complement": "ATCTAGAATCTCGGCTG"
+      },
+      "purpose": "Amplifies native genomic sequence",
+      "description": "Wild-type allele detection"
+    }
+  },
+  "discrimination_analysis": {
+    "floxed_allele_detection": {
+      "strategy": "FL primer set amplifies across loxP insertion",
+      "expected_product": "Larger amplicon due to loxP sequence insertion",
+      "primer_design": "Primers flank the loxP insertion site",
+      "specificity": "Should only amplify floxed allele",
+      "size_difference": "Expected ~34bp increase (loxP site size)"
+    },
+    "wildtype_allele_detection": {
+      "strategy": "WT primer set amplifies native genomic sequence",
+      "expected_product": "Native genomic amplicon size",
+      "primer_design": "Primers target original genomic sequence",
+      "specificity": "Should only amplify wild-type allele",
+      "size_difference": "Baseline size (no loxP insertion)"
+    },
+    "discrimination_mechanism": {
+      "method": "Size-based discrimination via PCR",
+      "principle": "loxP insertion creates size difference",
+      "detection": "Gel electrophoresis or qPCR analysis",
+      "reliability": "High if primers properly designed"
+    }
+  },
+  "compatibility_analysis": {
+    "forward_similarity": 20.0,
+    "reverse_similarity": 24.0,
+    "issues": [],
+    "assessment": "Compatible"
+  },
+  "final_recommendation": {
+    "overall_assessment": "LIKELY EFFECTIVE FOR DISCRIMINATION",
+    "confidence_level": "HIGH",
+    "reasoning": [
+      "FL primers designed to amplify across loxP insertion region",
+      "WT primers target native genomic sequence without loxP",
+      "Size difference should provide clear discrimination",
+      "Primer properties are within acceptable ranges",
+      "Low sequence similarity reduces cross-reactivity risk"
+    ],
+    "validation_needed": [
+      "Empirical testing with known floxed/WT samples",
+      "PCR optimization for both primer sets",
+      "Confirmation of expected amplicon sizes",
+      "Specificity testing to prevent cross-reactivity",
+      "Test with heterozygous samples"
+    ],
+    "expected_outcomes": {
+      "floxed_homozygous": "FL primers: Strong amplification, WT primers: No amplification",
+      "wildtype_homozygous": "FL primers: No amplification, WT primers: Strong amplification",
+      "heterozygous_flox_wt": "Both primer sets: Positive amplification (different sizes)"
+    },
+    "technical_considerations": [
+      "Ensure PCR conditions optimized for both primer sets",
+      "Use gel electrophoresis to visualize size differences",
+      "Consider qPCR with different reporters for multiplex detection",
+      "Validate with multiple independent samples"
+    ]
+  },
+  "analysis_date": "2025-10-15 13:28:32"
+}

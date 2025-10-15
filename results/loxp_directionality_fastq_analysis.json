@@ -1,0 +1,70 @@
+{
+  "analysis_type": "FASTQ-based loxP directionality analysis",
+  "complete_loxp_detected": false,
+  "component_evidence": true,
+  "samples": {
+    "PM-1": {
+      "orientation_bias": "Mixed orientations",
+      "component_hits": {
+        "loxP_left_arm": 0,
+        "loxP_right_arm": 1,
+        "loxP_spacer_wt": 1364,
+        "loxP_spacer_mut": 1350,
+        "lox_mini_1": 1054,
+        "lox_mini_2": 37,
+        "FRT_mini": 799,
+        "neomycin_resistance": 1,
+        "puromycin_resistance": 1,
+        "backbone_sequence": 0,
+        "loxP_left_arm_RC": 0,
+        "loxP_right_arm_RC": 0,
+        "loxP_spacer_wt_RC": 1350,
+        "loxP_spacer_mut_RC": 1364,
+        "lox_mini_1_RC": 1080,
+        "lox_mini_2_RC": 15,
+        "FRT_mini_RC": 835,
+        "neomycin_resistance_RC": 0,
+        "puromycin_resistance_RC": 0,
+        "backbone_sequence_RC": 0
+      },
+      "junction_sequences": 7615
+    },
+    "PM-2": {
+      "orientation_bias": "Mixed orientations",
+      "component_hits": {
+        "loxP_left_arm": 0,
+        "loxP_right_arm": 0,
+        "loxP_spacer_wt": 1259,
+        "loxP_spacer_mut": 1436,
+        "lox_mini_1": 1147,
+        "lox_mini_2": 30,
+        "FRT_mini": 857,
+        "neomycin_resistance": 0,
+        "puromycin_resistance": 1,
+        "backbone_sequence": 0,
+        "loxP_left_arm_RC": 0,
+        "loxP_right_arm_RC": 1,
+        "loxP_spacer_wt_RC": 1436,
+        "loxP_spacer_mut_RC": 1259,
+        "lox_mini_1_RC": 1118,
+        "lox_mini_2_RC": 23,
+        "FRT_mini_RC": 903,
+        "neomycin_resistance_RC": 0,
+        "puromycin_resistance_RC": 0,
+        "backbone_sequence_RC": 0
+      },
+      "junction_sequences": 7709
+    }
+  },
+  "predicted_outcome": {
+    "prediction": "COMPLEX RECOMBINATION",
+    "explanation": "Both samples show mixed orientations - multiple recombination products possible",
+    "expected_result": "Various deletions, inversions, and rearrangements"
+  },
+  "recommendations": [
+    "Perform PCR across loxP sites to confirm complete sequences",
+    "Test Cre recombination functionality in cell culture",
+    "Use Southern blot to confirm targeting integration",
+    "Sequence junction regions for complete loxP characterization"
+  ]
+}

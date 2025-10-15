@@ -1,0 +1,76 @@
+name: genomics
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Python and core packages
+  - python=3.10
+  - pip
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  
+  # Scientific computing
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - plotly
+  
+  # Bioinformatics Python packages
+  - biopython
+  - pysam
+  - pyvcf
+  - pybedtools
+  - cyvcf2
+  - bcbio-gff
+  
+  # Alignment tools
+  - bwa
+  - bowtie2
+  - minimap2
+  - star
+  - hisat2
+  
+  # Processing tools
+  - samtools
+  - bcftools
+  - bedtools
+  - tabix
+  - htslib
+  - picard
+  
+  # Quality control
+  - fastqc
+  - multiqc
+  - trimmomatic
+  - cutadapt
+  
+  # Variant calling and processing
+  - freebayes
+  - vcftools
+  - snpeff
+  
+  # Additional utilities
+  - parallel
+  - gnu-parallel
+  - pigz
+  - pbzip2
+  
+  # Development tools
+  - git
+  - make
+  - cmake
+  
+  # Pip packages
+  - pip:
+    - mappy
+    - pyfaidx
+    - deeptools
+    - genomepy
+    - ngs-tools
+    - quicksect
+    - intervaltree

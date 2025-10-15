@@ -1,0 +1,36 @@
+# Python packages for genomics analysis
+biopython>=1.81
+pysam>=0.21.0
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+scipy>=1.9.0
+scikit-learn>=1.1.0
+jupyter>=1.0.0
+jupyterlab>=3.5.0
+plotly>=5.11.0
+
+# Bioinformatics specific packages
+pyvcf>=0.6.8
+pybedtools>=0.9.0
+cyvcf2>=0.30.0
+bcbio-gff>=0.7.0
+mappy>=2.24
+pyfaidx>=0.7.0
+deeptools>=3.5.0
+genomepy>=0.13.0
+ngs-tools>=1.8.0
+quicksect>=0.3.0
+intervaltree>=3.1.0
+
+# Data visualization and analysis
+bokeh>=2.4.0
+altair>=4.2.0
+dash>=2.7.0
+
+# Development and testing
+pytest>=7.2.0
+black>=22.10.0
+flake8>=5.0.0
+mypy>=0.991

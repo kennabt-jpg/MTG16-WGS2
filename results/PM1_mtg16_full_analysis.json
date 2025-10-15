@@ -1,0 +1,9 @@
+{
+  "sample": "PM-1",
+  "gene_region": "16:92600000-93000000",
+  "recombination_sites": {},
+  "read_evidence": [],
+  "position_map": {},
+  "total_reads_analyzed": 22777,
+  "unique_positions": []
+}

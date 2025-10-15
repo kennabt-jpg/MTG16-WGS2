@@ -1,0 +1,64 @@
+{
+  "gene": "Cbfa2t3/Mtg16",
+  "chromosome": "16",
+  "analysis_date": "2025-10-15 08:11:43",
+  "samples_analyzed": [
+    "PM-1",
+    "PM-2"
+  ],
+  "targeted_exons": [
+    "Exon 1",
+    "Exon 2"
+  ],
+  "precise_coordinates": {
+    "PM-1": {
+      "Exon 1": {
+        "genomic_positions": [
+          92738221,
+          92738229
+        ],
+        "read_count": 8,
+        "sequence_types": [
+          "FRT_mini"
+        ]
+      },
+      "Exon 2": {
+        "genomic_positions": [
+          92780800
+        ],
+        "read_count": 10,
+        "sequence_types": [
+          "FRT_mini_RC"
+        ]
+      }
+    },
+    "PM-2": {
+      "Exon 1": {
+        "genomic_positions": [
+          92738221
+        ],
+        "read_count": 13,
+        "sequence_types": [
+          "FRT_mini"
+        ]
+      },
+      "Exon 2": {
+        "genomic_positions": [
+          92780800
+        ],
+        "read_count": 5,
+        "sequence_types": [
+          "FRT_mini_RC"
+        ]
+      }
+    }
+  },
+  "summary": {
+    "exons_targeted": 2,
+    "primary_target": "Exon 2",
+    "secondary_target": "Exon 1",
+    "exon_2_position": "~92,780,800",
+    "exon_1_positions": "~92,738,221-229",
+    "confirmation": "Both samples show consistent targeting patterns"
+  }
+}

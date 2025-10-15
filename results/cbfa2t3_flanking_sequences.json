@@ -1,0 +1,41 @@
+{
+  "analysis_info": {
+    "gene": "Cbfa2t3/Mtg16",
+    "chromosome": "16",
+    "flanking_window": "\u00b150bp",
+    "total_sites": 3,
+    "reference_genome": "GRCm39"
+  },
+  "targeting_sites": {
+    "site_1": {
+      "position": 92738221,
+      "chromosome": "16",
+      "upstream_sequence": "CCTAATATCATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCC",
+      "downstream_sequence": "GAAGTTCCAGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAA",
+      "combined_sequence": "CCTAATATCATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCCGAAGTTCCAGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAA",
+      "gc_content": 45.0,
+      "cpg_sites": 3,
+      "genomic_range": "chr16:92,738,171-92,738,271"
+    },
+    "site_2": {
+      "position": 92738229,
+      "chromosome": "16",
+      "upstream_sequence": "CATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCCGAAGTTCC",
+      "downstream_sequence": "AGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAAAGAATCCA",
+      "combined_sequence": "CATGAGCTCTTATGAGTCTCTTGATGACAGTTCCCAGGACCCGAAGTTCCAGGGAAGTTGAAAGACATCCCTAAACGACTCCGTATGTTCAAAGAATCCA",
+      "gc_content": 46.0,
+      "cpg_sites": 3,
+      "genomic_range": "chr16:92,738,179-92,738,279"
+    },
+    "site_3": {
+      "position": 92780800,
+      "chromosome": "16",
+      "upstream_sequence": "CCATGATATAATAACTCATGTGAGTCAGTGGATTAATACCTAGTTAGGAG",
+      "downstream_sequence": "GGAACTTCCTTAGCACATCAGTAATATAAAAAGTACATGAACTGAACTGT",
+      "combined_sequence": "CCATGATATAATAACTCATGTGAGTCAGTGGATTAATACCTAGTTAGGAGGGAACTTCCTTAGCACATCAGTAATATAAAAAGTACATGAACTGAACTGT",
+      "gc_content": 35.0,
+      "cpg_sites": 0,
+      "genomic_range": "chr16:92,780,750-92,780,850"
+    }
+  }
+}
